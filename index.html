@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Sabores Argentinos</title>
+    <!-- Font Awesome para el icono de WhatsApp -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurante Sabores Argentinos</h1>
+        <p>Disfrutá de los auténticos sabores de Argentina</p>
+    </header>
+
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="menu" class="menu-section">
+        <h2 class="titulo-menu">Nuestro Menú</h2>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Empanadas de Carne.jpg" alt="Empanadas Argentinas">
+            <h3>Empanadas de Carne</h3>
+            <p>Empanadas caseras rellenas de carne cortada a cuchillo, con especias y cebolla.</p>
+            <p class="precio">$1.200 (por docena)</p>
+        </div>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Asado Argentino.jpg" alt="Asado Argentino">
+            <h3>Asado Argentino</h3>
+            <p>Corte especial de carne asada a la parrilla, acompañado de ensaladas y chimichurri.</p>
+            <p class="precio">$3.500 (por persona)</p>
+        </div>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Milanesa a la Napolitana.avif" alt="Milanesa a la Napolitana">
+            <h3>Milanesa a la Napolitana</h3>
+            <p>Milanesa de carne cubierta con salsa de tomate, jamón y queso mozzarella gratinado.</p>
+            <p class="precio">$2.800</p>
+        </div>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Provoleta a la Parrilla.jpeg" alt="Provoleta a la Parrilla">
+            <h3>Provoleta a la Parrilla</h3>
+            <p>Queso provolone derretido a la parrilla, con orégano y ají molido.</p>
+            <p class="precio">$1.500</p>
+        </div>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Ensalada Rusa.jpeg" alt="Ensalada Rusa">
+            <h3>Ensalada Rusa</h3>
+            <p>Ensalada clásica con papa, zanahoria, arvejas, huevo y mayonesa.</p>
+            <p class="precio">$950 (porción individual)</p>
+        </div>
+        <div class="menu-item">
+            <img class="img-menu" src="img/Alfajor de Dulce de Leche.jpg" alt="Postre">
+            <h3>Alfajor de Dulce de Leche</h3>
+            <p>Alfajor tradicional relleno de dulce de leche y bañado en chocolate.</p>
+            <p class="precio">$450 (por unidad)</p>
+        </div>
+    </section>
+
+    <section id="horarios" style="text-align: center; padding: 2rem; background-color: white;">
+        <h2>Horarios y Ubicación</h2>
+        <p><strong>Lunes a Jueves:</strong> 11:00 AM - 11:00 PM</p>
+        <p><strong>Viernes a Domingo:</strong> 10:00 AM - 12:00 AM</p>
+        <p><strong>Dirección:</strong> Avenida Corrientes 1234, Buenos Aires, Argentina</p>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.05934509332!2d-58.3815703242678!3d-34.6037389713313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccabf0b5f1b9f%3A0x4b3a2b1e2e2e2e2e!2sAv.%20Corrientes%201234%2C%20C1043%20CABA!5e0!3m2!1ses!2sar!4v1634567890123!5m2!1ses!2sar"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>Contacto</h2>
+        <p>¿Tenés alguna consulta? ¡Escribinos por WhatsApp!</p>
+        <a href="https://wa.me/5491112345678" class="whatsapp-button" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            Chateá con Nosotros
+        </a>
+    </section>
+
+    <section id="reservas" class="reservation-form">
+        <h2>Reservá tu Mesa</h2>
+        <form id="reservationForm">
+            <input type="text" id="name" placeholder="Nombre y Apellido" required>
+            <input type="tel" id="phone" placeholder="Teléfono (ej: 11-1234-5678)" required>
+            <input type="date" id="date" required>
+            <input type="time" id="time" required>
+            <input type="number" id="people" placeholder="Cantidad de Personas" min="1" required>
+            <button type="submit">Confirmar Reserva</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Nanana Web Studio & Marketing® | Todos los derechos reservados.</p>
+    </footer>
+<script src="js/main.js"></script>
+</body>
+</html>
